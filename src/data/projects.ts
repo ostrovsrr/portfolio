@@ -24,7 +24,7 @@ export interface Project {
 export const featured: Project[] = [
   {
     title: 'Shopify Migration QA Platform',
-    description: 'Works with large CSV files, tells whether data will be accepted or rejected by Shopify bulk upload. Streamlines product / customer migration.',
+    description: 'Internal tool built at Helios Technology Solutions. Works with large CSV files, tells whether data will be accepted or rejected by Shopify bulk upload. Streamlines product / customer migration.',
     href: '/qa-platform',
     cover: { kind: 'qa-mock' },
     stats: [
